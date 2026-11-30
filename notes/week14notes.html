@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel = "icon" type = "image/x-icon" href = "../images/favicon.ico"
+    <link rel = "icon" type = "image/x-icon" href = "../images/favicon.ico">
     <title>Week 14 Modal</title>
 
     <style>
@@ -15,11 +15,24 @@
             padding: 5px;
         }
         /* write CSS to position our subscribe form and hide it when the page loads here */
-
+        #mymodal {
+            padding: 1.5em;
+            background-color: burlywood;
+            border: 2px solid black;
+            width: 400px;
+            margin-left: -100px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            display: none;
+        }
+        #closing {text-align: right;}
     </style>
     <script>
         /* add code to open and close our subscribe form */
+       function openModal () {document.getElementById('mymodal').style.display = 'block';}
 
+       function closeModal () {document.getElementById('mymodal').style.display = 'none';}
     </script>
 </head>
 <body>
@@ -34,10 +47,19 @@
         
         <p>Muffin pastry cupcake cheesecake icing lollipop. Jelly beans tootsie roll tootsie roll toffee gummi bears chocolate bar. Tart cake donut fruitcake oat cake sesame snaps jelly cookie icing. Jelly liquorice pudding biscuit cookie sweet roll tootsie roll dessert lollipop.</p>
 
-        <p><a class="button">Subscribe to Our Newsletter</a></p>
+        <p><a class="button" onclick = "openModal()">Subscribe to Our Newsletter</a></p>
 
         <!-- make a subscribe form here -->
-
+        <div id = "mymodal">
+            <form>
+                <p id = "closing" onclick = "closeModal()">X</p>
+              <h2> Subsscribe to Our Newsletter! </h2> 
+                <label> Your Email: </label> <br>
+                <input type = "text" id = "email" name = "email"> <br> <br>
+            
+                <input type = "submit" value = "Subscribe!">
+            </form>
+        </div>
     </div>
 </body>
 </html>
