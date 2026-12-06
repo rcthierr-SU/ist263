@@ -4,12 +4,12 @@
 @media only screen and (max-width: 800px) {nav a {max-width: 100%; display: block; padding: 10px} nav span {display: none}}
 
 nav {background-color: red;}
-nav {font-size: 20px;}
-nav {padding: 10px}
+nav {font-size: 25px;}
+nav {padding: 30px}
 nav {margin-bottom: 30px}
 nav {text-align: center;}
 
-nav a {font-color: blue;}
+nav a {font-color: blue; background-color: white; margin: 5px;border-radius: 5px;}
 nav a:hover {color: red; background-color: blue;}
 
 body {background-color: #0046a8;}
@@ -56,3 +56,8 @@ footer {margin-bottom: 30px}
 footer {text-align: center;}
 hr, footer {clear: both;}
 
+h1, h2, h3 {
+  font-family: "Quantico", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
