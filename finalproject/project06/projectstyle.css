@@ -19,6 +19,7 @@ body {background-color: #013d91;}
 body{color: white;}
 
 .skip {color: white}
+.skip:visited {color: white}
 
 h3 {text-decoration: underline;}
 
