@@ -1,20 +1,22 @@
-@media only screen and (max-width: 800px) 
-{.content {flex-direction: column;}}
+@media only screen and (min-width: 800px) 
+{.content {flex-direction: column;} .icon{display: none}}
 
-@media only screen and (max-width: 800px) {nav a {max-width: 100%; display: block; padding: 10px} nav span {display: none}}
+@media only screen and (max-width: 800px) {nav a {max-width: 100%; display: block; padding: 10px} nav span {display: none;}}
 
-nav {background-color: red;}
+nav {background-color: #a80303c5;}
 nav {font-size: 25px;}
-nav {padding: 30px}
+nav {padding: 35px}
 nav {margin-bottom: 30px}
 nav {text-align: center;}
 
-nav a {font-color: blue; background-color: white; margin: 5px;border-radius: 5px;}
-nav a:hover {color: red; background-color: blue;}
+nav a {font-color: red; margin: 5px; border-radius: 5px; padding: 3px;}
+nav a {background-color: rgba(128, 128, 128, 0.85)}
+nav a:hover {color: blue; background-color: red;}
+nav a:visited {color: blue;}
 
-body {background-color: #0046a8;}
+
+body {background-color: #013d91;}
 body{color: white;}
-body {font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif}
 
 h3 {text-decoration: underline;}
 
@@ -31,6 +33,7 @@ ul {font-size: 20px;}
 
 
 figcaption {color: white;}
+figcaption {background-color: #910000}
 
 .tabcontent {max-width: 100%;}
 .tabcontent {margin: 0 auto;}
@@ -42,6 +45,9 @@ figcaption {color: white;}
 .comments {text-align: left;}
 
 #SM1 {display: block; margin: auto; max-width: 100%;}
+#ASM1 {display: block; margin: auto; max-width: 100%}
+#MCU1 {display: block; margin: auto; max-width: 100%}
+#SV1 {display: block; margin: auto; max-width: 100%}
 
 .tabs {display: flex; gap: 1em; justify-content: center;}
 .tabs button {flex: 1;}
@@ -51,12 +57,14 @@ button{color: white; font-size: 20px;}
 
 footer a {color: blue}
 footer a:hover {color: red; background-color: blue}
-footer {background-color: red}
+footer {background-color: #a80303c5}
 footer {margin-bottom: 30px}
+footer {padding: 10px}
 footer {text-align: center;}
+footer span {background-color: rgba(128, 128, 128, 0.85);}
 hr, footer {clear: both;}
 
-h1, h2, h3 {
+h1, h2, h3, body, nav, figcaption, button {
   font-family: "Quantico", sans-serif;
   font-weight: 400;
   font-style: normal;

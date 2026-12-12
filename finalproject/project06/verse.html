@@ -3,47 +3,103 @@
 <head> 
     <meta charset = "utf-8">
     <meta name = "viewport" content = "width=device-width, intial-scale = 0">
+    <link rel = "stylesheet" href = "projectstyle.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+<script>
+    function movieOff () {
+        document.getElementById("SV1").style.display = 'none';
+            
+        document.getElementById("SV2").style.display = 'none';}
+
+    
+    function openSV1 () {
+        document.getElementById('SV1').style.display = 'block';}
+
+    function openSV2 () {
+        document.getElementById('SV2').style.display = 'block';}
+    
+    function ShowandHide() {
+        var x = document.getElementById("nav");
+        if (x.style.display === "none") { x.style.display = "block";} else {x.style.display = "none";}} 
+</script>
 
     <title> The Spider-Verse </title>
 </head>
 
-<body>
-    <nav>
+<body onload = "movieOff(); openSV1();">
+    <img class = "icon" src = "../../images/spideycon.png" alt = "Spider-Man Icon" onclick = "ShowandHide();">
+
+    <nav id = "nav">
         <a href = "index.html"> Home</a> <span>|</span>
         <a href = "tobey.html"> Spider-Man</a> <span>|</span>
         <a href = "andrew.html"> The Amazing Spider-Man</a> <span>|</span>
         <a href = "tom.html"> MCU Spider-Man</a> <span>|</span>
-        <a href = "verse.html">Spider-Verse Spider-Man</a>
+        <a href = "verse.html"><strong>Spider-Verse Spider-Man</strong></a>
     </nav>
 
     <h1> Spider-Verse </h1>
-    
+    <p>
+        The last Spider-Man Series being discussed is the only animated franchise, the Spider-Verse series. So far, this series comprises two movies with a third to be released in June 2027. Other than the main difference of being animated compared to live-action, the Spider-Verse movies follow Miles Morales. An Afro-Latina 15 year-old from Brooklyn who takes up the mantle of Spider-Man following the death of Peter Parker.
+    </p>
+
+    <div class = "tabs">
+        <button class = "tlink" onclick = "movieOff(); openSV1()"> Spider-Man: Into the Spider-Verse </button>
+
+        <button class = "tlink" onclick = "movieOff(); openSV2()"> Spider-Man: Across the Spider-Verse </button>
+    </div> 
+
+<div id = "SV1" class = "tabcontent">
+    <h2>Spider-Man: Into the Spider-Verse</h2>
     <figure>
         <img src = "../../images/verse1.jpg" alt = "Spider-Man: Into the Spider-Verse Poster">
         <figcaption><strong>Credit:</strong> Sony Pictures </figcaption>
     </figure>
 
+    <div class = "facts">
+       <h3> Quick Facts: </h3>
+        <ul class = "facts" style = "list-style-type: none;">
+            <li> <strong> Movie Name:</strong>Spider-Man: Into the Spider-Verse </li>
+            <li> <strong> Runtime:</strong> 116 minutes</li>
+            <li> <strong>Director:</strong> Peter Ramsey, Bob Persichetti & Rodney Rothman </li>
+            <li> <strong> Main Actor:</strong> Shameik Moore </li>
+            <li> <strong> Villains:</strong> Kingpin & Doc Ock</li>
+        </ul>
+    </div>
+    <div class = "comments">
+        <h3>Commentary:</h3>
+        <p>
+        Honestly, the first animated Spider-Man film is one of my favortie movies. Easily has a place on my Letterboxd Top 4. Into the Spider-Verse fundamentally changed pre-teen Ayrn as a person in the best way. I really enjoyed seeing a person of color as my favorite superhero on the big screen (proof that representation matters). The main reason I love this movie is the visuals. The animation is STUNNING and the “The Leap of Faith” scene is genuinely my favorite scene in media ever! I will die on this hill. On top of all that, I really like the gags and how they brought all of the different Spider-People togehter and gave them all similar but at the same time different backstories.
+        </p>
+    </div>
+</div>
+
+<div id = "SV2" class = "tabcontent">
+    <h2>Spider-Man: Across the Spider-Verse</h2>
     <figure>
         <img src = "../../images/verse2.jpg" alt = "Spider-Man: Across the Spider-Verse Poster">
         <figcaption><strong>Credit:</strong> Sony Pictures </figcaption>
     </figure>
-
-<p>
-        The last Spider-Man Series being discussed is the only animated franchise, the Spider-Verse series. So far, this series comprises two movies with a third to be released in June 2027. Other than the main difference of being animated compared to live-action, the Spider-Verse movies follow Miles Morales. A 15 year old who takes up the mantle of Spider-Man following the death of Peter Parker. <br>
-</p>
-
-       <h2> Quick Facts: </h2>
-        <ul>
-            <li> <strong> Movie Names: </strong>Spider-Man: Into the Spider-Verse, Spider-Man: Across the Spider-Verse</li>
-            <li> <strong> Runtimes: </strong> 116 minutes, 140 minutes </li>
-            <li> <strong>Director: </strong> Peter Ramsey/Bob Persichetti/Rodney Rothman, Joaquim Dos Santos/Kemp Powers/Justin K. Thompson</li>
-            <li> <strong> Main Actor:</strong> Tom Holland </li>
-            <li> <strong> Villains:</strong> Kingpin/Doc Ock, Spot/ Miguel O'Hara</li>
-        </ul> <br>
-<p>
-    <br> <strong>Commentary:</strong> <br>
-    Honestly, the animated series is one of my favorite Spider-man movies. Into the Spider-Verse fundamentally changed pre-teen Ayrn as a person in the best way ever. These movies gave me a new found respect for animation and I loved seeing a person of color as my favorite superhero on the big screen (further proof that representation matters). The main reason I love these movies is the visuals. These movies are STUNNING! Into the Spider-Verse has a scene called “The Leap of Faith” and genuinely it might be my favorite piece of cinema ever! I will die on this hill.
-</p>
+    <div class = "facts">
+        <h3> Quick Facts: </h3>
+        <ul class = "facts" style = "list-style-type: none;">
+            <li> <strong> Movie Name: </strong>Spider-Man: Across the Spider-Verse</li>
+            <li> <strong> Runtime: </strong>140 minutes </li>
+            <li> <strong>Director: </strong>Joaquim Dos Santos, Kemp Powers & Justin K. Thompson</li>
+            <li> <strong> Main Actor: </strong>Shameik Moore </li>
+            <li> <strong> Villains: </strong>Spot & Miguel O'Hara</li>
+        </ul>
+    </div>
+    <div class = "comments">
+        <h3>Commentary:</h3>
+        <p>
+            This movie is also very strong. There is a beautiful mix of animation styles and I enjoyed meeting more Spider-People (Hobie Brown my beloved!). Also the fact that one of the villan's backstory includes a gag from the first movie that lasted maybe a few frames is actually genius. My main qualm with this one is, though it is still a great movie, it fact that it feels like half a movie. Despite being nearly a 3 hour movie, in my opinion it relies too much on the fact that the audience knows there will be a third movie, whereas Into the Spider-Verse is a perfect movie just as a stand alone movie. 
+        </p>
+    </div>
+</div>
 
 <hr>
 <footer> 
@@ -51,6 +107,5 @@
     <br> <span>	&copy; Ayrn Webster 2026 </span>
 </footer>
 </body>
-
 
 </html>

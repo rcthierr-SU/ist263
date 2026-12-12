@@ -10,18 +10,27 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
 
+    <script>
+        function ShowandHide() {
+            var x = document.getElementById("nav");
+            if (x.style.display === "none") { x.style.display = "block";} else {x.style.display = "none";}} 
+    </script>
+
     <title> Welcome! </title>
 </head>
 
 <body>
+
 <header>
-    <nav>
+    <img class = "icon" src = "../../images/spideycon.png" alt = "Spider-Man Icon" onclick = "ShowandHide();">
+    <nav id = nav>
         <a href = "index.html"> <strong>Home</strong></a> <span>|</span>
         <a href = "tobey.html"> Spider-Man</a> <span>|</span>
         <a href = "andrew.html"> The Amazing Spider-Man</a> <span>|</span>
         <a href = "tom.html"> MCU Spider-Man</a> <span>|</span>
         <a href = "verse.html">Spider-Verse Spider-Man</a>
     </nav>
+    
     <figure class = "wholeimage1">
         <img class = "bigpic" src = "../../images/home_image.png" alt = "Spider-Man Banner Image">
         <figcaption><strong>Credit:</strong> James Bareham & Polygon </figcaption>
@@ -56,20 +65,17 @@
         <img class = "mepic" src = "../../images/mepic.jpg" alt = "Photo of Ayrn and somone in a Spider-Man costume at Disney in California">
         <figcaption>Me & Spider-Man at Disney a few years ago! <strong>Credit:</strong> Ayrn Webster </figcaption>
     </figure>
-
-
-
 </main>
 
+    <hr>
     <footer>
-        <hr> 
         <span> follow me on letterboxd 
             <a href = "https://letterboxd.com/rye_bread38/" target = "_blank"> @rye_bread38 </a> 
         </span>
         <br> 
         <span> &copy; Ayrn Webster 2026 </span>
     </footer>
-</body>
 
+</body>
 
 </html>

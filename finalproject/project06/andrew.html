@@ -3,49 +3,103 @@
 <head> 
     <meta charset = "utf-8">
     <meta name = "viewport" content = "width=device-width, intial-scale = 0">
-        <link rel="shortcut icon" type="image/x-icon" href="../../images/spideycon.ico">
+
+    <link rel="shortcut icon" type="image/x-icon" href="../../images/spideycon.ico">
+
+    <link rel = "stylesheet" href = "projectstyle.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+<script>
+    function movieOff () {
+        document.getElementById("ASM1").style.display = 'none';
+            
+        document.getElementById("ASM2").style.display = 'none';}
+
+    
+    function openASM1 () {
+        document.getElementById('ASM1').style.display = 'block';}
+
+    function openASM2 () {
+        document.getElementById('ASM2').style.display = 'block';}
+        
+    function ShowandHide() {
+        var x = document.getElementById("nav");
+        if (x.style.display === "none") { x.style.display = "block";} else {x.style.display = "none";}} 
+</script>
+   
     <title> The Amazing Spider-Man </title>
 </head>
 
-<body>
-    <nav>
+<body onload = "movieOff(); openASM1();">
+    <img class = "icon" src = "../../images/spideycon.png" alt = "Spider-Man Icon" onclick = "ShowandHide();">
+
+    <nav id = "nav">
         <a href = "index.html"> Home</a> <span>|</span>
         <a href = "tobey.html"> Spider-Man</a> <span>|</span>
-        <a href = "andrew.html"> The Amazing Spider-Man</a> <span>|</span>
+        <a href = "andrew.html"><strong>The Amazing Spider-Man</strong></a> <span>|</span>
         <a href = "tom.html"> MCU Spider-Man</a> <span>|</span>
         <a href = "verse.html">Spider-Verse Spider-Man</a>
     </nav>
 
     <h1> The Amazing Spider-Man </h1>
+    <p>
+        The second theatrical run of Spider-Man is The Amazing Spider-Man ran from 2012 to 2014 and spanned two movies. In these films, Spider-Man is played by Andrew Garfield and the films are directed by Marc Webb. One of the major differences between this series of movies and the 2000’s run is the love interest of Gwen Stacy compared to the original Mary Jane (MJ). <br>
+    </p>
 
+<div class = "tabs">
+        <button class = "tlink" onclick = "movieOff(); openASM1()"> The Amazing Spider-Man </button>
+        <button class = "tlink" onclick = "movieOff(); openASM2()"> The Amazing Spider-Man 2 </button>
+</div>
+
+<div id = "ASM1" class = "tabcontent">
+    <h2>The Amazing Spider-Man</h2>
     <figure>
         <img src = "../../images/andrew1.jpg" alt = "The Amazing Spider-Man Poster">
         <figcaption><strong>Credit:</strong> Sony Pictures </figcaption>
     </figure>
-
+    <div class = "facts">
+    <h3> Quick Facts: </h3>
+        <ul class = "facts" style = "list-style-type: none;">
+            <li> <strong> Movie Name: </strong> The Amazong Spider-Man <li>
+            <li> <strong> Runtime: </strong> 136 minutes </li>
+            <li> <strong>Director: </strong> Marc Webb </li>
+            <li> <strong> Main Actor:</strong> Andrew Garfield </li>
+            <li> <strong> Villains:</strong> Lizard </li>
+        </ul>
+    </div>
+    <div class = "comments">
+       <h3> Commentary: </h3>
+        <p>
+            Similar to the latter two installments of the original Spider-Man theatrical run, the Amazing Spider-Man movies are often regarded as mediocore or dissapointing films. Though they aren't as engaging as other films featured in this wiki, I do enjoy Andrew Garfield's performance in this movie and how he embodies the character Spider-Man.
+        </p>
+    </div>
+</div>
+<div class = "tabcontent" id = "ASM2">
     <figure>
         <img src = "../../images/andrew2.jpg" alt = "The Amazing Spider-Man 2 Poster">
         <figcaption><strong>Credit:</strong> Sony Pictures </figcaption>
     </figure>
-
-<p>
-        The second theatrical run of Spider-Man is The Amazing Spider-Man ran from 2012 to 2014 and spanned two movies. In these films, Spider-Man is played by Andrew Garfield and the films are directed by Marc Webb. One of the major differences between this series of movies and the 2000’s run is the love interest of Gwen Stacy compared to the original Mary Jane (MJ). <br>
-</p>
-
-        <h2> Quick Facts: </h2>
-        <ul>
-            <li> <strong> Movie Names: </strong> The Amazing Spider-Man, The Amazing Spider-Man 2 </li>
-            <li> <strong> Runtimes: </strong> 132 minutes, 142 minutes </li>
+    <div class = "facts">
+    <h3> Quick Facts: </h3>
+        <ul class = "facts" style = "list-style-type: none;">
+            <li> <strong> Movie Name: </strong> The Amazong Spider-Man 2<li>
+            <li> <strong> Runtime: </strong> 142 minutes </li>
             <li> <strong>Director: </strong> Marc Webb </li>
             <li> <strong> Main Actor:</strong> Andrew Garfield </li>
-            <li> <strong> Villains:</strong> Lizard, Green Goblin, Rhino, Electro </li>
-        </ul> <br>
+            <li> <strong> Villains:</strong> Green Goblin, Electro, Sandman  </li>
+        </ul>
+    </div>
+    <div class = "comments">
+       <h3> Commentary: </h3>
+        <p>
+            Honestly, I can't even defent this film. They kill Gwen Stacy in one of the most gut-wrenching scenes in cinema I've ever seen, and for that I will never forgive Marc Webb.  
+        </p>
+    </div>
+</div>
 
-<p>
-    <strong> Commentary:</strong> <br>
-        Unfortunately, it is a common sentiment in the Spider-Man fandom that the Amazing Spider-Man movies are the weakest of the movie franchises and, I can’t help but agree with the masses. I wouldn’t go as far as calling them absolute garbage, but they definitely have their flaws. Overall, Andrew Garfield does a decent job portraying the superhero, and the effects are actually pretty good, but they start to fall flat in terms of writing and general enjoyment of the films. On top of that, the absolutely <strong>vile</strong> way they kill Gwen Stacy in the second movie is enough to scare anyone away from these movies. <br>
-        <br>
-</p>
 
 <hr>
 <footer> 

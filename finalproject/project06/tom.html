@@ -4,58 +4,159 @@
     <meta charset = "utf-8">
     <meta name = "viewport" content = "width=device-width, intial-scale = 0">
     <link rel="shortcut icon" type="image/x-icon" href="spideycon.ico">
-    <title> Marvel's Spider-Man </title>
+
+    <link rel = "stylesheet" href = "projectstyle.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+<script>
+    function movieOff () {
+        document.getElementById("MCU1").style.display = 'none';
+            
+        document.getElementById("MCU2").style.display = 'none';
+        
+        document.getElementById("MCU3").style.display = 'none';
+        
+        document.getElementById("MCU4").style.display = 'none';}
+
+    
+    function openMCU1 () {
+        document.getElementById('MCU1').style.display = 'block';}
+
+    function openMCU2 () {
+        document.getElementById('MCU2').style.display = 'block';}
+
+    function openMCU3 () {
+        document.getElementById('MCU3').style.display = 'block';}
+
+    function openMCU4 () {
+        document.getElementById('MCU4').style.display = 'block';}
+    
+    function ShowandHide() {
+        var x = document.getElementById("nav");
+        if (x.style.display === "none") { x.style.display = "block";} else {x.style.display = "none";}}
+</script>
+   
+<title> Marvel's Spider-Man </title>
 </head>
 
-<body>
-    <nav>
+<body onload = "movieOff(); openMCU1();">
+    <img class = "icon" src = "../../images/spideycon.png" alt = "Spider-Man Icon" onclick = "ShowandHide();">
+
+    <nav id = "nav">
         <a href = "index.html"> Home</a> <span>|</span>
         <a href = "tobey.html"> Spider-Man</a> <span>|</span>
         <a href = "andrew.html"> The Amazing Spider-Man</a> <span>|</span>
-        <a href = "tom.html"> MCU Spider-Man</a> <span>|</span>
+        <a href = "tom.html"> <strong>MCU Spider-Man</strong></a> <span>|</span>
         <a href = "verse.html">Spider-Verse Spider-Man</a>
     </nav>
 
     <h1> MCU Spider-Man </h1>
+    <p>
+        The run of Spider-Man is simply titled just that, but the character has been incorporated into the Marvel Cinematic Universe which is owned by Disney. Previously the rights to the Spider-Man IP had been owned by Sony. The Spider-Man character, played by Tom Holland, was first introduced in Captain America: Civil War (2016, The Russo Brothers) and has been in 7 movies. The MCU version has gotten the most title films with the most recent movie being released in July 2026. The first three movies were directed by Jon Watts and the fourth was directed by Destin Daniel Cretton. <br>
+    </p>
+<div class = "tabs">
+        <button class = "tlink" onclick = "movieOff(); openMCU1();"> Spider-Man: Homecoming </button>
+        <button class = "tlink" onclick = "movieOff(); openMCU2();"> Spider-Man: Far From Home </button>
+        <button class = "tlink" onclick = "movieOff(); openMCU3();"> Spider-Man: No Way Home </button>
+        <button class = "tlink" onclick = "movieOff(); openMCU4();"> Spider-Man: Brand New Day</button>
+</div>
 
+<div id = "MCU1" class = "tabcontent">
     <figure>
         <img src = "../../images/tom1.jpg" alt = "Spider-Man: Homecoming Poster">
         <figcaption><strong>Credit:</strong> Sony Pictures & Marvel Studios</figcaption>
     </figure>
+    <div class = "facts">
+    <h3> Quick Facts: </h3>
+        <ul class = "facts" style = "list-style-type: none;">
+            <li> <strong> Movie Name: </strong> Spider-Man: Homecoming <li>
+            <li> <strong> Runtime: </strong> 133 minutes </li>
+            <li> <strong>Director: </strong> Jon Watts </li>
+            <li> <strong> Main Actor:</strong> Tom Holland </li>
+            <li> <strong> Villains:</strong> Vulture </li>
+        </ul>
+    </div>
+    <div class = "comments">
+       <h3> Commentary: </h3>
+        <p>
+           I really enjoy this movie because I was nearing my teen years when it came out, and Tom Holland had a bit of a baby face so he was a more believable 15 year old. I was also really excited when Spider-man got introduced into the MCU and I think this was a really good introduction.
+        </p>
+    </div>
+</div>
 
+<div id = MCU2 class = "tabcontent">
     <figure>
         <img src = "../../images/tom2.jpg" alt = "Spider-Man: Far From Home Poster">
         <figcaption><strong>Credit:</strong> Sony Pictures & Marvel Studios</figcaption>
     </figure>
+    <div class = "facts">
+      <h3> Quick Facts: </h3>
+        <ul class = "facts" style = "list-style-type: none;">
+            <li> <strong> Movie Name: </strong> Spider-Man: Far From Home <li>
+            <li> <strong> Runtime: </strong> 130 minutes </li>
+            <li> <strong>Director: </strong> Jon Watts </li>
+            <li> <strong> Main Actor:</strong> Tom Holland </li>
+            <li> <strong> Villains:</strong> Mysterio </li>
+        </ul>      
+    </div>
+    <div class = "comments">
+       <h3> Commentary: </h3>
+        <p>
+           This is one of my favorite Marvel movies ever! I really like how Peter tries to break away from the shadow of Tony Stark he finds himself in. I also really enjoy a lot of the jokes in the movie and the development of MJ and Peter's relationship. 
+        </p>
+    </div>
+</div>
 
+<div id = "MCU3" class = "tabcontent">
     <figure>
         <img src = "../../images/tom3.jpg" alt = "Spider-Man: No Way Home Poster">
         <figcaption><strong>Credit:</strong> Sony Pictures & Marvel Studios</figcaption>
     </figure>
+    <div class = "facts">
+      <h3> Quick Facts: </h3>
+        <ul class = "facts" style = "list-style-type: none;">
+            <li> <strong> Movie Name: </strong> Spider-Man: No Way Home <li>
+            <li> <strong> Runtime: </strong> 148 minutes </li>
+            <li> <strong>Director: </strong> Jon Watts </li>
+            <li> <strong> Main Actor:</strong> Tom Holland </li>
+            <li> <strong> Villains:</strong> Green Goblin/Doc Ock/Electro/Lizard/Sandman </li>
+        </ul>      
+    </div>
+    <div class = "comments">
+       <h3> Commentary: </h3>
+        <p>
+           Though this movie is mostly fan service and I am a loud hater of how Marvel has been handling Multiverse Theory, I really like Far From Home. I liked being able to see the all the characters I've been obsessed with since I was a kid together on the big screen. I am really sad about how the movie ended but, credit where credit is due, it leads into the next movie very well.
+        </p>
+    </div>
+</div>
 
+<div id = "MCU4" class = "tabcontent">
     <figure>
         <img src = "../../images/tom4.jpg" alt = "Spider-Man: Brand New Day Poster">
         <figcaption><strong>Credit:</strong> Sony Pictures & Marvel Studios</figcaption>
     </figure>
-
-<p>
-        The run of Spider-Man is simply titled just that, but the character has been incorporated into the Marvel Cinematic Universe which is owned by Disney. Previously the rights to the Spider-Man IP had been owned by Sony. The Spider-Man character, played by Tom Holland, was first introduced in Captain America: Civil War (2016, The Russo Brothers) and has been in 7 movies. The MCU version has gotten the most title films with the most recent movie being released in July 2026. The first three movies were directed by Jon Watts and the fourth was directed by Destin Daniel Cretton. <br>
-</p>
-
-
-       <h2> Quick Facts: </h2>
-        <ul>
-            <li> <strong> Movie Names: </strong>Spider-Man: Homecoming, Spider-Man: Far From Home, Spider-Man: No Way Home, Spider-Man: Brand New Day</li>
-            <li> <strong> Runtimes: </strong> 133 minutes, 130 minutes, 148 minutes, 145 minutes</li>
-            <li> <strong>Director: </strong> Jon Watts/Destin Daniel Cretton </li>
+   <div class = "facts">
+      <h3> Quick Facts: </h3>
+        <ul class = "facts" style = "list-style-type: none;">
+            <li> <strong> Movie Name: </strong> Spider-Man: Brand New Day <li>
+            <li> <strong> Runtime: </strong> 152 minutes </li>
+            <li> <strong>Director: </strong> Destin Daniel Cretton </li>
             <li> <strong> Main Actor:</strong> Tom Holland </li>
-            <li> <strong> Villains:</strong> Vulture, Mysterio, Green Goblin/Doc Ock/Electro/Lizard/Sandman, Jean Grey/The (literal) Government</li>
-        </ul> <br>
+            <li> <strong> Villains:</strong> Jean Grey/The (literal) US Government</li>
+        </ul>      
+    </div>
+    <div class = "comments">
+       <h3> Commentary: </h3>
+        <p>
+           I'm willinging to atribute this to recency bias, but this movie is REALLY good! It was really interesting seeing Peter restart his life after May's death and everyone forgetting him. The gag of Spider-Man never taking off his mask, even in siturations such as a bathhouse, was one of my favorites and the dynamic between Peter and Frank is a fun one. I will say, that I have mixed feelings about the X-Men being introduced into the MCU but I'll hear them out for more Spider-Man content. Speaking of more content, the end of this film sets up another movie SO WELL. I wish there was a video from when I saw the movie in theaters and leapt when Ned said "Peter?" litreral chills.
+        </p>
+    </div>   
+</div>
 
-<p>
-        <strong>Commentary:</strong> <br>
-        Of the live-action runs of Spider-Man, the MCU version is definitely my favorite. This is because when those movies were released I was around the age that Peter Parker was supposed to be. This allowed me to see myself more in the character. This was especially true with the most recent movie where Peter is a broke 20-something living in New York trying to figure himself out. Something I can heavily relate to. Sure I’m not fighting a ginger with psycho powers or the literal government, but I know how it feels to not know my place in the world or what the hell I’m doing with my life. One of the main qualms I have with these films is that in the first 2 movies Peter is stuck cleaning up Tony Stark’s messes instead of fighting his own villains, and the third movie is pretty much fan service AND they kill Aunt May. It was good fan service, but fan service nonetheless.
-</p>
+
 <hr>
 <footer> 
     follow me on letterboxd <a href = "https://letterboxd.com/rye_bread38/" target = "_blank"> @rye_bread38 </a>
