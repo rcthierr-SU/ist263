@@ -1,13 +1,22 @@
-@media only screen and (min-width: 800px) 
-{.content {flex-direction: column;} .icon{display: none}}
+.icon {display: none;}
 
-@media only screen and (max-width: 800px) {nav a {max-width: 100%; display: block; padding: 10px} nav span {display: none;}}
+@media only screen and (max-width: 800px) 
+{.content {flex-direction: column;}
+.tabs {flex-direction: column;}
+.icon {display: block;}
+nav a {display: none;}
+span {display: none;} 
+nav {flex-direction: column;}}
 
+@media only screen and (max-width: 800px) {nav a {max-width: 100%; display: block; padding: 10px}}
+
+nav {display: flex; gap: 10px;}
 nav {background-color: #a80303c5;}
 nav {font-size: 25px;}
 nav {padding: 35px}
 nav {margin-bottom: 30px}
 nav {text-align: center;}
+nav {justify-content: center;}
 
 nav a {font-color: red; margin: 5px; border-radius: 5px; padding: 3px;}
 nav a {background-color: rgba(128, 128, 128, 0.85)}
@@ -26,17 +35,16 @@ h3 {text-decoration: underline;}
 p {font-size: 20px;}
 ul {font-size: 20px;}
 
-.content {display: flex; align-items:flex-start; gap: 2em;}
+.content {display: flex; gap: 1rem;}
 
 .bigpic {max-width: 100%;}
-.wholeimage1 {display: block; margin: auto; width: 50%;}
+.wholeimage1 {display: block; margin: auto; width: 50%; max-width: 100%}
 
 .mepic {margin: 0 3em 0 0;}
 .mepic_whole {float: right; max-width: 100%; height: auto;}
 
-
-figcaption {color: white;}
-figcaption {background-color: #910000}
+.figcaption {color: white;}
+.figcaption {background-color: #910000}
 
 .tabcontent {max-width: 100%;}
 .tabcontent {margin: 0 auto;}
